@@ -27,3 +27,10 @@ The scanner uses Python's standard library, with optional tqdm for progress disp
 The scanner is heuristic, not a full C++ parser. Simple class names can collide across namespaces. Observed benchmark timings are not certified worst-case execution-time bounds. No automated test suite is included in this checkout.
 
 See [LICENSE](LICENSE) for reuse terms. Report issues with a minimal example and environment details.
+
+## Related C++ analysis tools
+
+- [cppdep](https://github.com/yamenetoo/cppdep) — Dependency graphs and runtime modeling.
+- [sbmmod](https://github.com/yamenetoo/sbmmod) — Statistical module discovery.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.
